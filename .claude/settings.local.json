@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /c/Users/nb052/Desktop/Code/wms/src -type f \\\\\\(-name *.ts -o -name *.tsx \\\\\\))",
+      "Bash(npx tsc:*)",
+      "Bash(find /c/Users/nb052/Desktop/Code/wms/src -type f \\\\\\(-name *.tsx -o -name *.ts \\\\\\))",
+      "Bash(grep -l AppLayout c:Usersnb052DesktopCodewmssrcapp***.tsx)",
+      "Bash(grep -r \"dangerouslySetInnerHTML\\\\|eval\\\\|new Function\\\\|innerHTML\" /c/Users/nb052/Desktop/Code/Warehouse-Management-System/src --include=*.ts --include=*.tsx)",
+      "Bash(grep -r console. /c/Users/nb052/Desktop/Code/Warehouse-Management-System/src --include=*.ts --include=*.tsx)",
+      "Bash(grep -r window. /c/Users/nb052/Desktop/Code/Warehouse-Management-System/src --include=*.ts --include=*.tsx)",
+      "Bash(ls c:/Users/nb052/Desktop/Code/Warehouse-Management-System/*.sql c:/Users/nb052/Desktop/Code/Warehouse-Management-System/supabase/migrations/*.sql)",
+      "Bash(ls c:/Users/nb052/Desktop/Code/Warehouse-Management-System/*.sql)",
+      "Bash(node -e \":*)",
+      "Bash(find src/app src/components -name \"*.tsx\" -exec grep -l \"bg-\\\\|text-\\\\|border-\" {})",
+      "Bash(xargs grep:*)",
+      "Bash(xargs head:*)",
+      "Read(//c/Users/nb052/Desktop/Code/Warehouse-Management-System/**)",
+      "Bash(npx --prefix \"C:/Users/nb052/Desktop/Code/Warehouse-Management-System\" tsc --noEmit)",
+      "Bash(npm run *)",
+      "Bash(del \"c:\\\\Users\\\\nb052\\\\Desktop\\\\Code\\\\Warehouse-Management-System\\\\src\\\\components\\\\ui\\\\DateInput.tsx\")",
+      "Bash(git stash *)",
+      "Bash(git push *)",
+      "Bash(git checkout *)",
+      "Bash(git add *)",
+      "Bash(git commit -m ' *)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\nb052\\Desktop\\Code\\Warehouse-Management-System"
+    ]
+  }
+}
